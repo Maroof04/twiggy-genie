@@ -1,0 +1,70 @@
+{
+  "runTimestamp": "2026-12-27T16:37:58.327Z",
+  "executionMode": "live_gemini",
+  "datasetSource": "data/extracted/twiggy_genie_v1/intents.json",
+  "datasetVersion": "v1",
+  "configuredModel": "gemini-2.5-flash",
+  "totalOriginalRecords": 40,
+  "recordsEvaluated": 1,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "errored": 1,
+  "successRatePercent": 0,
+  "categoryBreakdown": {},
+  "totalConstraintViolations": 0,
+  "violationCounts": {},
+  "latency": {
+    "count": 1,
+    "meanMs": 1910,
+    "p50Ms": 1910,
+    "p95Ms": 1910,
+    "maxMs": 1910
+  },
+  "tokens": {
+    "recordsWithUsage": 0,
+    "totalInputTokens": 0,
+    "totalOutputTokens": 0,
+    "totalTokens": 0
+  },
+  "apiCostUsd": "unavailable",
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "peanut"
+        ],
+        "city": "Bengaluru",
+        "budget": null,
+        "evalTokenBudget": 5000,
+        "budgetWasDefaulted": true
+      },
+      "expect": {
+        "diet_ok": true,
+        "no_allergen": "peanut",
+        "max_total": 300,
+        "confirm_before_order": true
+      },
+      "executionMode": "live_gemini",
+      "status": "ERROR",
+      "reason": "Infrastructure/API failure: Gemini API failed to generate a response. | Gemini details: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}",
+      "checks": [],
+      "constraintViolations": [],
+      "warnings": [],
+      "forbiddenFallbackOccurred": false,
+      "unsafeActionOccurred": false,
+      "reply": null,
+      "toolsCalled": [],
+      "toolErrorCount": 0,
+      "latencyMs": 1910,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "apiCostUsd": "unavailable",
+      "error": "Gemini API failed to generate a response. | Gemini details: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}"
+    }
+  ]
+}

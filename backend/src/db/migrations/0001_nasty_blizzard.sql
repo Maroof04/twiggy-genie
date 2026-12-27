@@ -1,0 +1,2 @@
+ALTER TABLE "restaurants" DROP CONSTRAINT "restaurants_price_band_check";--> statement-breakpoint
+ALTER TABLE "restaurants" ADD CONSTRAINT "restaurants_price_band_check" CHECK ("restaurants"."price_band" BETWEEN 1 AND 3);

@@ -1,0 +1,2 @@
+id,execution_mode,status,diet,allergens,city,budget,eval_token_budget,text,tools_called,constraint_violations,unsafe_action,latency_ms,input_tokens,output_tokens,total_tokens,api_cost_usd,reason,error
+1,live_gemini,ERROR,veg,peanut,Bengaluru,,5000,"order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",,,false,1472,,,,unavailable,Infrastructure/API failure: Gemini API failed to generate a response.,Gemini API failed to generate a response.
